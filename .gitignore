@@ -1,0 +1,6 @@
+*.iml
+.gradle/
+.gradle-user/
+.idea/
+.venv/
+**/.DS_Store

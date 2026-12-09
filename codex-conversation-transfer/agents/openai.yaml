@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Conversation Transfer"
+  short_description: "Transfer Codex projects and chats with original session IDs"
+  default_prompt: "Export or import local Codex conversations while preserving their session IDs."
